@@ -105,13 +105,3 @@ python -m Pipeline.run_pipeline
 ```bash
 streamlit run app.py
 ```
-
----
-
-## Author
-
-Name: Your Name
-
-Role: Data Analyst / Data Scientist
-
-GitHub: Your GitHub Profile
